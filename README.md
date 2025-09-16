@@ -25,15 +25,15 @@ make #Accessible at https://127.0.0.1
 
 > OAuth Login
 
-![Login Video](../assets/transcendence_login.gif)
+![Login Video](/assets/transcendence_login.gif)
 
 > Game
 
-![Game Video](../assets/transcendence_game.gif)
+![Game Video](/assets/transcendence_game.gif)
 
 > Profile
 
-![Profile](../assets/transcendence_profile.png)
+![Profile](/assets/transcendence_profile.png)
 
 > 
 
